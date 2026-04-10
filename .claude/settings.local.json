@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 \"/Users/hungluu/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/7efd7021-89c4-4744-b8ba-3d08089f6251/a7b8beb6-6012-4505-bc26-2d40167249f5/skills/ui-ux-pro-max/scripts/search.py\" \"portfolio personal cyberpunk futuristic dark neon experimental\" --design-system -p \"Neon Portfolio\" -f markdown)",
+      "Bash(python3 \"/Users/hungluu/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/7efd7021-89c4-4744-b8ba-3d08089f6251/a7b8beb6-6012-4505-bc26-2d40167249f5/skills/ui-ux-pro-max/scripts/search.py\" \"glassmorphism neon dark animation micro-interaction\" --domain style)",
+      "Bash(python3 \"/Users/hungluu/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/7efd7021-89c4-4744-b8ba-3d08089f6251/a7b8beb6-6012-4505-bc26-2d40167249f5/skills/ui-ux-pro-max/scripts/search.py\" \"animation scroll entrance parallax hover\" --domain ux)",
+      "Bash(python3 \"/Users/hungluu/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/7efd7021-89c4-4744-b8ba-3d08089f6251/a7b8beb6-6012-4505-bc26-2d40167249f5/skills/ui-ux-pro-max/scripts/search.py\" \"timeline interactive hero section\" --domain landing)"
+    ]
+  }
+}
